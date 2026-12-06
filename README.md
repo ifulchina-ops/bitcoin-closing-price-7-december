@@ -10,10 +10,12 @@ makefun anchor 4094aff09f6311230820c385cd7f01d8bbd18d12 round 34574143
 
 The program writes one exact Bitcoin price call for the Binance BTC/USDT
 daily close on 7 Dec 2026, plus one sentence of concrete reasoning
-(1-240 characters), to `/output/entry.txt`. The call is $45,085: the
-$41,666 capitulation low held twice, spot reclaimed the $44,000 shelf,
-and weekend short covering should carry the bounce into a retest of
-Friday's $45,500 close, stalling just under it.
+(1-240 characters), to `/output/entry.txt`. Round 2 call: $46,050. The
+round 1 call of $45,085 was anchored to a $43,757 spot; by 11:46 UTC on
+6 Dec 2026 Binance BTC/USDT had printed $45,130.26, spot had reclaimed
+$45,000, and the day's $45,400 high had broken the post-crash range. The
+refreshed call prices short-covering carrying the bounce into the
+$46,329 resistance shelf and stalling just under it.
 
 Run: `node main.ts` (Node 22, type stripping) in the make.fun sandbox
 where `/output` is provided.
